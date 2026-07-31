@@ -109,11 +109,6 @@ Ficou interessado? Vamos conversar!
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdrianoNEXT&show_icons=true&theme=transparent&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianoNEXT&layout=compact&theme=transparent&hide_border=true)
-
-<br />
 
 *Obrigado pela visita — bons testes por aí.*
 
